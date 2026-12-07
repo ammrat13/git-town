@@ -30,5 +30,13 @@ func RenderSection(args RenderSectionArgs) string {
 	treeWithProposals := AddProposalsToTree(tree, args.Connector)
 
 	// step 3: render the tree into Markdown format
-	return RenderTree(treeWithProposals, args.CurrentBranch, args.Direction, args.ForgeType, args.Connector)
+	return RenderTree(RenderTreeArgs{
+		Connector:     args.Connector,
+		CurrentBranch: args.CurrentBranch,
+		DisplayArgs: RenderTreeDisplayArgs{
+			Direction: args.Direction,
+		},
+		ForgeType: args.ForgeType,
+		Tree:      treeWithProposals,
+	})
 }
