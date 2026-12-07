@@ -58,7 +58,6 @@ Feature: sync the current feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **branch-1 proposal** :point_left:
             - #2
@@ -77,7 +76,6 @@ Feature: sync the current feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - **branch-2 proposal** :point_left:
@@ -96,7 +94,6 @@ Feature: sync the current feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - #2
@@ -145,7 +142,6 @@ Feature: sync the current feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **branch-1 proposal** :point_left:
             - #2
@@ -164,7 +160,6 @@ Feature: sync the current feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - **branch-2 proposal** :point_left:
@@ -183,7 +178,6 @@ Feature: sync the current feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - #2

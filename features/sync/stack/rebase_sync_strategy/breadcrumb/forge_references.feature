@@ -53,7 +53,6 @@ Feature: sync stacked changes and update proposals with forge references
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **parent proposal** :point_left:
             - #2
@@ -71,7 +70,6 @@ Feature: sync stacked changes and update proposals with forge references
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - **child proposal** :point_left:
@@ -118,7 +116,6 @@ Feature: sync stacked changes and update proposals with forge references
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **parent proposal** :point_left:
             - [child proposal](https://example.com/pr/2)
@@ -136,7 +133,6 @@ Feature: sync stacked changes and update proposals with forge references
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - [parent proposal](https://example.com/pr/1)
             - **child proposal** :point_left:
@@ -183,7 +179,6 @@ Feature: sync stacked changes and update proposals with forge references
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **parent proposal** :point_left:
             - [child proposal](https://example.com/pr/2)
@@ -201,7 +196,6 @@ Feature: sync stacked changes and update proposals with forge references
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - [parent proposal](https://example.com/pr/1)
             - **child proposal** :point_left:
@@ -248,7 +242,6 @@ Feature: sync stacked changes and update proposals with forge references
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **parent proposal** :point_left:
             - !2+
@@ -266,7 +259,6 @@ Feature: sync stacked changes and update proposals with forge references
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - !1+
             - **child proposal** :point_left:

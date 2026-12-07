@@ -48,7 +48,6 @@ Feature: sync stacked changes without updating proposals of observed branches
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - **child proposal** :point_left:

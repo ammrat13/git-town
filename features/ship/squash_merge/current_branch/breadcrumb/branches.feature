@@ -62,7 +62,6 @@ Feature: ship a parent branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **child proposal** :point_left:
 
@@ -103,7 +102,6 @@ Feature: ship a parent branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **child** :point_left:
 

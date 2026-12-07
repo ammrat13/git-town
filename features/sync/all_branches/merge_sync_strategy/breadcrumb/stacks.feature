@@ -64,7 +64,6 @@ Feature: sync all branches and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **alpha proposal** :point_left:
             - #2
@@ -83,7 +82,6 @@ Feature: sync all branches and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - **beta proposal** :point_left:
@@ -102,7 +100,6 @@ Feature: sync all branches and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - #2

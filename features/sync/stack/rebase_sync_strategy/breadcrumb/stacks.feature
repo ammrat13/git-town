@@ -52,7 +52,6 @@ Feature: sync stacked changes and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **parent proposal** :point_left:
             - #2
@@ -70,7 +69,6 @@ Feature: sync stacked changes and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - **child proposal** :point_left:
@@ -113,7 +111,6 @@ Feature: sync stacked changes and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **parent proposal** :point_left:
             - #2
@@ -131,7 +128,6 @@ Feature: sync stacked changes and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - **child proposal** :point_left:

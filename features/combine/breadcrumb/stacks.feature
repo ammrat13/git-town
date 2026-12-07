@@ -72,7 +72,6 @@ Feature: combine the current feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **alpha proposal** :point_left:
             - #3
@@ -90,7 +89,6 @@ Feature: combine the current feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - **gamma proposal** :point_left:
@@ -132,7 +130,6 @@ Feature: combine the current feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **alpha proposal** :point_left:
 
@@ -149,7 +146,6 @@ Feature: combine the current feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - **gamma** :point_left:

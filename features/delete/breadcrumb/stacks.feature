@@ -71,7 +71,6 @@ Feature: delete the current feature branch from a stack and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **alpha proposal** :point_left:
             - #3
@@ -102,7 +101,6 @@ Feature: delete the current feature branch from a stack and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - **gamma1 proposal** :point_left:
@@ -120,7 +118,6 @@ Feature: delete the current feature branch from a stack and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - **gamma2 proposal** :point_left:
@@ -139,7 +136,6 @@ Feature: delete the current feature branch from a stack and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - #4
@@ -190,7 +186,6 @@ Feature: delete the current feature branch from a stack and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **alpha proposal** :point_left:
             - gamma2
@@ -220,7 +215,6 @@ Feature: delete the current feature branch from a stack and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - **gamma1** :point_left:
@@ -238,7 +232,6 @@ Feature: delete the current feature branch from a stack and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - **gamma2** :point_left:
@@ -257,7 +250,6 @@ Feature: delete the current feature branch from a stack and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - gamma2

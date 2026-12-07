@@ -76,7 +76,6 @@ Feature: rename the current feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **alpha proposal** :point_left:
             - new
@@ -95,7 +94,6 @@ Feature: rename the current feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - new
@@ -141,7 +139,6 @@ Feature: rename the current feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **alpha proposal** :point_left:
 
@@ -158,7 +155,6 @@ Feature: rename the current feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #1
             - new

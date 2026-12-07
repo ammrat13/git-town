@@ -34,7 +34,7 @@ type RenderTreeDisplayArgs struct {
 
 func RenderTree(args RenderTreeArgs) string {
 	var builder strings.Builder
-	builder.WriteString("\n-------------------------\n")
+	builder.WriteString("\n")
 
 	spacesPerIndent := spacesPerIndentDefault
 	if forgedomain.IsBitbucket(args.ForgeType) {

@@ -62,7 +62,6 @@ Feature: change the parent of a feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #3
             - **child proposal** :point_left:
@@ -91,7 +90,6 @@ Feature: change the parent of a feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **new-parent proposal** :point_left:
             - #1
@@ -129,7 +127,6 @@ Feature: change the parent of a feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #3
             - **child** :point_left:
@@ -158,7 +155,6 @@ Feature: change the parent of a feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **new-parent proposal** :point_left:
 

@@ -77,7 +77,6 @@ Feature: swap a feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #2
             - **branch-1 proposal** :point_left:
@@ -96,7 +95,6 @@ Feature: swap a feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **branch-2 proposal** :point_left:
             - #1
@@ -115,7 +113,6 @@ Feature: swap a feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - #2
             - #1
@@ -171,7 +168,6 @@ Feature: swap a feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - branch-2
             - **branch-1** :point_left:
@@ -189,7 +185,6 @@ Feature: swap a feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - **branch-2** :point_left:
 
@@ -206,7 +201,6 @@ Feature: swap a feature branch and update proposals
 
         <!-- branch-stack-start -->
 
-        -------------------------
         - main
           - branch-2
             - branch-1

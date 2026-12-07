@@ -43,7 +43,6 @@ func TestRenderTree(t *testing.T) {
 			Proposal: None[forgedomain.Proposal](),
 		}
 		want := `
--------------------------
 - main
     - feature-1
         - **feature-1A** :point_left:
@@ -93,7 +92,6 @@ func TestRenderTree(t *testing.T) {
 			Proposal: None[forgedomain.Proposal](),
 		}
 		want := `
--------------------------
 - main
     - feature-1
         - **feature-1A** :point_left:
@@ -143,7 +141,6 @@ func TestRenderTree(t *testing.T) {
 			Proposal: None[forgedomain.Proposal](),
 		}
 		want := `
--------------------------
 - main
   - feature-1
     - **feature-1A** :point_left:
@@ -201,7 +198,6 @@ func TestRenderTree(t *testing.T) {
 			Proposal: None[forgedomain.Proposal](),
 		}
 		want := `
--------------------------
 - main
   - **Feature 1 proposal** :point_left:
     - https://www.github.com/git-town/pull/1A
@@ -251,7 +247,6 @@ func TestRenderTree(t *testing.T) {
 			Proposal: None[forgedomain.Proposal](),
 		}
 		want := `
--------------------------
 - **feature-1A** :point_left:
 - https://www.github.com/git-town/pull/1B
 - feature-1
@@ -297,7 +292,6 @@ func TestRenderTree(t *testing.T) {
 			Proposal: None[forgedomain.Proposal](),
 		}
 		want := `
--------------------------
 - main
   - feature-1
     - **feature-2** :point_left:
