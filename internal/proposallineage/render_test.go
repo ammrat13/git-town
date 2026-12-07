@@ -88,12 +88,14 @@ func TestRender(t *testing.T) {
 		})
 		var connector forgedomain.Connector = &testFinder{}
 		have := proposallineage.RenderSection(proposallineage.RenderSectionArgs{
-			Breadcrumb:    configdomain.ProposalBreadcrumbBranches,
 			Connector:     Some(connector),
 			CurrentBranch: "feature-a",
-			Direction:     configdomain.ProposalBreadcrumbDirectionDown,
-			Lineage:       lineage,
-			Order:         configdomain.OrderAsc,
+			DisplayArgs: proposallineage.RenderSectionDisplayArgs{
+				Breadcrumb: configdomain.ProposalBreadcrumbBranches,
+				Direction:  configdomain.ProposalBreadcrumbDirectionDown,
+				Order:      configdomain.OrderAsc,
+			},
+			Lineage: lineage,
 		})
 		want := `
 
@@ -117,12 +119,14 @@ func TestRender(t *testing.T) {
 		})
 		var connector forgedomain.Connector = &failingFinder{}
 		have := proposallineage.RenderSection(proposallineage.RenderSectionArgs{
-			Breadcrumb:    configdomain.ProposalBreadcrumbBranches,
 			Connector:     Some(connector),
 			CurrentBranch: "feature-a",
-			Direction:     configdomain.ProposalBreadcrumbDirectionDown,
-			Lineage:       lineage,
-			Order:         configdomain.OrderAsc,
+			DisplayArgs: proposallineage.RenderSectionDisplayArgs{
+				Breadcrumb: configdomain.ProposalBreadcrumbBranches,
+				Direction:  configdomain.ProposalBreadcrumbDirectionDown,
+				Order:      configdomain.OrderAsc,
+			},
+			Lineage: lineage,
 		})
 		want := `
 
@@ -144,12 +148,14 @@ func TestRender(t *testing.T) {
 		})
 		var connector forgedomain.Connector = &testFinder{}
 		have := proposallineage.RenderSection(proposallineage.RenderSectionArgs{
-			Breadcrumb:    configdomain.ProposalBreadcrumbStacks,
 			Connector:     Some(connector),
 			CurrentBranch: "no-proposal-a",
-			Direction:     configdomain.ProposalBreadcrumbDirectionDown,
-			Lineage:       lineage,
-			Order:         configdomain.OrderAsc,
+			DisplayArgs: proposallineage.RenderSectionDisplayArgs{
+				Breadcrumb: configdomain.ProposalBreadcrumbStacks,
+				Direction:  configdomain.ProposalBreadcrumbDirectionDown,
+				Order:      configdomain.OrderAsc,
+			},
+			Lineage: lineage,
 		})
 		want := `
 

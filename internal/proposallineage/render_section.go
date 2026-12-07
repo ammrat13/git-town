@@ -8,21 +8,25 @@ import (
 )
 
 type RenderSectionArgs struct {
-	Breadcrumb    configdomain.ProposalBreadcrumb
 	Connector     Option[forgedomain.Connector]
 	CurrentBranch gitdomain.LocalBranchName
-	Direction     configdomain.ProposalBreadcrumbDirection
+	DisplayArgs   RenderSectionDisplayArgs
 	ForgeType     Option[forgedomain.DetectedForgeType]
 	Lineage       configdomain.Lineage
-	Order         configdomain.Order
+}
+
+type RenderSectionDisplayArgs struct {
+	Breadcrumb configdomain.ProposalBreadcrumb
+	Direction  configdomain.ProposalBreadcrumbDirection
+	Order      configdomain.Order
 }
 
 // RenderSection provides the branch lineage for the given branch in Markdown format, ready to be embedded into a proposal body.
 func RenderSection(args RenderSectionArgs) string {
 	// step 1: calculate the lineage tree for the given branch
-	tree := CalculateTree(args.CurrentBranch, args.Lineage, args.Order)
+	tree := CalculateTree(args.CurrentBranch, args.Lineage, args.DisplayArgs.Order)
 
-	if !args.Breadcrumb.DisplayBreadcrumb(tree.BranchCount()) {
+	if !args.DisplayArgs.Breadcrumb.DisplayBreadcrumb(tree.BranchCount()) {
 		return ""
 	}
 
@@ -34,7 +38,7 @@ func RenderSection(args RenderSectionArgs) string {
 		Connector:     args.Connector,
 		CurrentBranch: args.CurrentBranch,
 		DisplayArgs: RenderTreeDisplayArgs{
-			Direction: args.Direction,
+			Direction: args.DisplayArgs.Direction,
 		},
 		ForgeType: args.ForgeType,
 		Tree:      treeWithProposals,

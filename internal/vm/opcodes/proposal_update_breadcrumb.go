@@ -36,13 +36,15 @@ func (self *ProposalUpdateBreadcrumb) Run(args shared.RunArgs) error {
 	for _, proposal := range proposals {
 		oldProposalBody := proposal.Data.Data().Body.GetOrZero()
 		lineageSection := proposallineage.RenderSection(proposallineage.RenderSectionArgs{
-			Breadcrumb:    args.Config.Value.NormalConfig.ProposalBreadcrumb,
 			Connector:     args.Connector,
 			CurrentBranch: self.Branch,
-			Direction:     args.Config.Value.NormalConfig.ProposalBreadcrumbDirection,
-			ForgeType:     args.DetectedForgeType,
-			Lineage:       args.Config.Value.NormalConfig.Lineage,
-			Order:         args.Config.Value.NormalConfig.Order,
+			DisplayArgs: proposallineage.RenderSectionDisplayArgs{
+				Breadcrumb: args.Config.Value.NormalConfig.ProposalBreadcrumb,
+				Direction:  args.Config.Value.NormalConfig.ProposalBreadcrumbDirection,
+				Order:      args.Config.Value.NormalConfig.Order,
+			},
+			ForgeType: args.DetectedForgeType,
+			Lineage:   args.Config.Value.NormalConfig.Lineage,
 		})
 		updatedProposalBody := proposallineage.UpdateProposalBody(oldProposalBody, lineageSection)
 		if updatedProposalBody == oldProposalBody {

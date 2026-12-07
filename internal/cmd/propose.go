@@ -386,13 +386,15 @@ func proposeProgram(repo execute.OpenRepoResult, data proposeData) program.Progr
 		proposalBody := data.proposalBody
 		if updateBreadcrumb {
 			lineageSection := proposallineage.RenderSection(proposallineage.RenderSectionArgs{
-				Breadcrumb:    data.config.NormalConfig.ProposalBreadcrumb,
 				Connector:     data.connector,
 				CurrentBranch: branchToPropose.name,
-				Direction:     data.config.NormalConfig.ProposalBreadcrumbDirection,
-				ForgeType:     data.detectedForgeType,
-				Lineage:       data.config.NormalConfig.Lineage,
-				Order:         data.config.NormalConfig.Order,
+				DisplayArgs: proposallineage.RenderSectionDisplayArgs{
+					Breadcrumb: data.config.NormalConfig.ProposalBreadcrumb,
+					Direction:  data.config.NormalConfig.ProposalBreadcrumbDirection,
+					Order:      data.config.NormalConfig.Order,
+				},
+				ForgeType: data.detectedForgeType,
+				Lineage:   data.config.NormalConfig.Lineage,
 			})
 			if len(lineageSection) > 0 {
 				proposalBody = Some(proposallineage.UpdateProposalBody(proposalBody.GetOrZero(), lineageSection))
