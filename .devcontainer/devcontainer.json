@@ -21,6 +21,6 @@
     "--security-opt",
     "seccomp=unconfined",
     "--security-opt",
-    "label=disable"
+    "label:disable"
   ]
 }
