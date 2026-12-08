@@ -334,6 +334,7 @@ EnterForgeData:
 		PerennialRegex:              perennialRegex,
 		ProposalBreadcrumb:          proposalBreadcrumb,
 		ProposalBreadcrumbDirection: proposalBreadcrumbDirection,
+		ProposalBreadcrumbHeader:    None[configdomain.ProposalBreadcrumbHeader](), // the setup assistant doesn't ask for this
 		PushBranches:                pushBranches,
 		PushHook:                    pushHook,
 		ForgeURL:                    None[configdomain.ForgeURL](),

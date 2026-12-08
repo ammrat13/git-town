@@ -125,6 +125,7 @@ func printConfig(config config.UnvalidatedConfig, showSecrets configdomain.ShowS
 	print.Header("Propose")
 	print.Entry("breadcrumb", format.StringsSetting(config.NormalConfig.ProposalBreadcrumb.String()))
 	print.Entry("breadcrumb direction", format.StringsSetting(config.NormalConfig.ProposalBreadcrumbDirection.String()))
+	print.Entry("breadcrumb header", format.OptionalStringerSetting(config.NormalConfig.ProposalBreadcrumbHeader))
 	fmt.Println()
 	print.Header("Ship")
 	print.Entry("delete tracking branch", format.Bool(config.NormalConfig.ShipDeleteTrackingBranch.ShouldDeleteTrackingBranch()))

@@ -67,6 +67,7 @@ type NormalConfig struct {
 	PerennialRegex              Option[configdomain.PerennialRegex]
 	ProposalBreadcrumb          configdomain.ProposalBreadcrumb
 	ProposalBreadcrumbDirection configdomain.ProposalBreadcrumbDirection
+	ProposalBreadcrumbHeader    Option[configdomain.ProposalBreadcrumbHeader]
 	PushBranches                configdomain.PushBranches
 	PushHook                    configdomain.PushHook
 	ShareNewBranches            configdomain.ShareNewBranches
@@ -124,6 +125,7 @@ func NewNormalConfigFromPartial(partial configdomain.PartialConfig, defaults Nor
 		PerennialRegex:              partial.PerennialRegex,
 		ProposalBreadcrumb:          partial.ProposalBreadcrumb.GetOr(defaults.ProposalBreadcrumb),
 		ProposalBreadcrumbDirection: proposalBreadcrumbDirection,
+		ProposalBreadcrumbHeader:    partial.ProposalBreadcrumbHeader,
 		PushBranches:                partial.PushBranches.GetOr(defaults.PushBranches),
 		PushHook:                    partial.PushHook.GetOr(defaults.PushHook),
 		ShareNewBranches:            partial.ShareNewBranches.GetOr(defaults.ShareNewBranches),
@@ -199,6 +201,7 @@ func (self *NormalConfig) OverwriteWith(other configdomain.PartialConfig) Normal
 		PerennialRegex:              other.PerennialRegex.Or(self.PerennialRegex),
 		ProposalBreadcrumb:          other.ProposalBreadcrumb.GetOr(self.ProposalBreadcrumb),
 		ProposalBreadcrumbDirection: other.ProposalBreadcrumbDirection.GetOr(self.ProposalBreadcrumbDirection),
+		ProposalBreadcrumbHeader:    other.ProposalBreadcrumbHeader.Or(self.ProposalBreadcrumbHeader),
 		PushBranches:                other.PushBranches.GetOr(self.PushBranches),
 		PushHook:                    other.PushHook.GetOr(self.PushHook),
 		ShareNewBranches:            other.ShareNewBranches.GetOr(self.ShareNewBranches),
@@ -359,6 +362,7 @@ func DefaultNormalConfig() NormalConfig {
 		PerennialRegex:              None[configdomain.PerennialRegex](),
 		ProposalBreadcrumb:          configdomain.ProposalBreadcrumbNone,
 		ProposalBreadcrumbDirection: configdomain.ProposalBreadcrumbDirectionDown,
+		ProposalBreadcrumbHeader:    None[configdomain.ProposalBreadcrumbHeader](),
 		PushBranches:                true,
 		PushHook:                    true,
 		ShareNewBranches:            configdomain.ShareNewBranchesNone,

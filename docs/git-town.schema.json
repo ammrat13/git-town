@@ -149,6 +149,9 @@
         "breadcrumb-direction": {
           "type": "string"
         },
+        "breadcrumb-header": {
+          "type": "string"
+        },
         "lineage": {
           "type": "string"
         }

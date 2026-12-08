@@ -74,6 +74,7 @@ func Validate(data Data, finalMessages stringslice.Collector) (configdomain.Part
 		perennialRegex              Option[configdomain.PerennialRegex]
 		proposalBreadcrumb          Option[configdomain.ProposalBreadcrumb]
 		proposalBreadcrumbDirection Option[configdomain.ProposalBreadcrumbDirection]
+		proposalBreadcrumbHeader    Option[configdomain.ProposalBreadcrumbHeader]
 		pushBranches                Option[configdomain.PushBranches]
 		pushHook                    Option[configdomain.PushHook]
 		shareNewBranches            Option[configdomain.ShareNewBranches]
@@ -232,6 +233,10 @@ func Validate(data Data, finalMessages stringslice.Collector) (configdomain.Part
 			proposalBreadcrumbDirection, err = configdomain.ParseProposalBreadcrumbDirection(stringss.Trim(*data.Propose.BreadcrumbDirection), messages.ConfigFile)
 			ec.Check(err)
 		}
+		if data.Propose.BreadcrumbHeader != nil {
+			proposalBreadcrumbHeader, err = configdomain.ParseProposalBreadcrumbHeader(stringss.Trim(*data.Propose.BreadcrumbHeader), messages.ConfigFile)
+			ec.Check(err)
+		}
 	}
 	if data.Ship != nil {
 		if data.Ship.DeleteTrackingBranch != nil {
@@ -334,6 +339,7 @@ func Validate(data Data, finalMessages stringslice.Collector) (configdomain.Part
 		PerennialRegex:              perennialRegex,
 		ProposalBreadcrumb:          proposalBreadcrumb,
 		ProposalBreadcrumbDirection: proposalBreadcrumbDirection,
+		ProposalBreadcrumbHeader:    proposalBreadcrumbHeader,
 		PushBranches:                pushBranches,
 		PushHook:                    pushHook,
 		ForgeURL:                    None[configdomain.ForgeURL](),

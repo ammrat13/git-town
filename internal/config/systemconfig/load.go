@@ -58,6 +58,7 @@ func Load() configdomain.PartialConfig {
 		PerennialRegex:              None[configdomain.PerennialRegex](),
 		ProposalBreadcrumb:          None[configdomain.ProposalBreadcrumb](),
 		ProposalBreadcrumbDirection: None[configdomain.ProposalBreadcrumbDirection](),
+		ProposalBreadcrumbHeader:    None[configdomain.ProposalBreadcrumbHeader](),
 		PushBranches:                None[configdomain.PushBranches](),
 		PushHook:                    None[configdomain.PushHook](),
 		ForgeURL:                    None[configdomain.ForgeURL](),

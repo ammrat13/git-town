@@ -63,6 +63,7 @@ func New(args NewArgs) configdomain.PartialConfig {
 		PerennialRegex:              None[configdomain.PerennialRegex](),
 		ProposalBreadcrumb:          None[configdomain.ProposalBreadcrumb](),
 		ProposalBreadcrumbDirection: None[configdomain.ProposalBreadcrumbDirection](),
+		ProposalBreadcrumbHeader:    None[configdomain.ProposalBreadcrumbHeader](),
 		PushHook:                    None[configdomain.PushHook](),
 		ForgeURL:                    None[configdomain.ForgeURL](),
 		ShareNewBranches:            None[configdomain.ShareNewBranches](),

@@ -61,6 +61,7 @@ func (self Hosting) IsEmpty() bool {
 type Propose struct {
 	Breadcrumb          *string `toml:"breadcrumb"`
 	BreadcrumbDirection *string `toml:"breadcrumb-direction"`
+	BreadcrumbHeader    *string `toml:"breadcrumb-header"`
 	Lineage             *string `toml:"lineage"`
 }
 

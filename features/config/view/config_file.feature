@@ -42,6 +42,7 @@ Feature: display information from config file
 
       [propose]
       breadcrumb = "stacks"
+      breadcrumb-header = "my header"
 
       [ship]
       delete-tracking-branch = true
@@ -105,6 +106,7 @@ Feature: display information from config file
       Propose:
         breadcrumb: stacks
         breadcrumb direction: down
+        breadcrumb header: my header
 
       Ship:
         delete tracking branch: yes

@@ -60,6 +60,7 @@ origin-hostname = "github.com"
 [propose]
 breadcrumb = "stacks"
 breadcrumb-direction = "up"
+breadcrumb-header = "My header"
 
 [ship]
 delete-tracking-branch = false
@@ -114,6 +115,7 @@ upstream = true
 				Propose: &configfile.Propose{
 					Breadcrumb:          new("stacks"),
 					BreadcrumbDirection: new("up"),
+					BreadcrumbHeader:    new("My header"),
 				},
 				PushHook:        nil,
 				PushNewBranches: nil,
@@ -186,6 +188,7 @@ upstream = true
 				PerennialRegex:              asserts.NoError1(configdomain.ParsePerennialRegex("release-.*", "test")),
 				ProposalBreadcrumb:          Some(configdomain.ProposalBreadcrumbStacks),
 				ProposalBreadcrumbDirection: Some(configdomain.ProposalBreadcrumbDirectionUp),
+				ProposalBreadcrumbHeader:    Some(configdomain.ProposalBreadcrumbHeader("My header")),
 				PushBranches:                None[configdomain.PushBranches](),
 				PushHook:                    Some(configdomain.PushHook(true)),
 				ShareNewBranches:            Some(configdomain.ShareNewBranchesPush),

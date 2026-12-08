@@ -57,6 +57,7 @@ Feature: no configuration data
       Propose:
         breadcrumb: none
         breadcrumb direction: down
+        breadcrumb header: (not set)
 
       Ship:
         delete tracking branch: yes

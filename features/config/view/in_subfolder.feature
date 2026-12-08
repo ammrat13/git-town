@@ -55,6 +55,7 @@ Feature: show the configuration from a subfolder
       Propose:
         breadcrumb: none
         breadcrumb direction: down
+        breadcrumb header: (not set)
 
       Ship:
         delete tracking branch: yes

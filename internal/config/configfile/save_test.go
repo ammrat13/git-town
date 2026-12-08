@@ -77,6 +77,7 @@ func TestSave(t *testing.T) {
 				PerennialRegex:              perennialRegex,
 				ProposalBreadcrumb:          Some(configdomain.ProposalBreadcrumbBranches),
 				ProposalBreadcrumbDirection: Some(configdomain.ProposalBreadcrumbDirectionUp),
+				ProposalBreadcrumbHeader:    Some(configdomain.ProposalBreadcrumbHeader("My header")),
 				PushBranches:                Some(configdomain.PushBranches(true)),
 				PushHook:                    Some(configdomain.PushHook(true)),
 				ShareNewBranches:            Some(configdomain.ShareNewBranchesPropose),
@@ -125,6 +126,7 @@ origin-hostname = "forge"
 [propose]
 breadcrumb = "branches"
 breadcrumb-direction = "up"
+breadcrumb-header = "My header"
 
 [ship]
 delete-tracking-branch = true

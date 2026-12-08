@@ -54,6 +54,7 @@ Feature: show the configuration when using an alternative config file
       Propose:
         breadcrumb: none
         breadcrumb direction: down
+        breadcrumb header: (not set)
 
       Ship:
         delete tracking branch: yes

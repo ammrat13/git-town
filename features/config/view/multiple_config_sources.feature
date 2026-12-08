@@ -129,6 +129,7 @@ Feature: show the configuration
       Propose:
         breadcrumb: stacks
         breadcrumb direction: down
+        breadcrumb header: (not set)
 
       Ship:
         delete tracking branch: no
